@@ -6,3 +6,7 @@
 3. Exploring
 4. Choose an activity
 5. 참가 신청서를 작성한다.
+6. 
+
+***ㅇ
+
